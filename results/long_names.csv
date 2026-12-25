@@ -1,0 +1,2 @@
+device,domain,queries,unique_names,long_labels,mean_entropy,txt,first_ist,last_ist
+HQ-SRV-RPT01,cloudsync-backup.example,1063,1041,1039,4.37,1062,2026-11-21 01:11:41,2026-11-21 02:35:17
